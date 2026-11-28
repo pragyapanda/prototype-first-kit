@@ -2,6 +2,16 @@
 
 From a problem statement to a clickable prototype and a user test script in one afternoon, with Claude Code.
 
+## Start here
+
+Teams often spend weeks writing a detailed spec for a new feature (a PRD, or product requirements document), build it, and only then learn that people don't want it or can't use it. A cheaper path is to make a prototype first: a rough, clickable version of the screen that looks real but has nothing real behind it. Put it in front of five people, watch what they do, and decide.
+
+This kit walks you through that in one afternoon using Claude Code, an AI assistant that runs on your computer. You describe the problem in a sentence. It helps you name the one guess that would sink the idea if it's wrong, builds a prototype that tests that guess, writes the script for your five test sessions, and turns your notes into a go, pivot or stop decision.
+
+For example, "Team leads take a week to approve expense claims" becomes a clickable approval screen, a test script and a decision backed by what testers actually did. You can try that prototype below.
+
+Who it's for: product managers, designers and founders who want evidence before they commit to building.
+
 ![The expense approval example prototype](docs/screenshots/expense-approval.png)
 
 Live example: [expense approval prototype](https://pragyapanda.github.io/prototype-first-kit/examples/expense-approval/prototype.html) (fictional company, invented data). Press `?` on the page to see the facilitator log.
