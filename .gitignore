@@ -1,0 +1,17 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Tooling, if you add any
+node_modules/
+test-results/
+playwright-report/
+
+# Your own work stays local by default. Remove this block to commit it.
+work/*
+!work/.gitkeep
